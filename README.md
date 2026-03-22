@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DopamineDetox
+
+**"See the manipulation. Choose clarity."**
+
+DopamineDetox uses AI to expose the manipulation techniques hidden in your social media feed and shows you what your content looks like without the tricks.
+
+Built for the [Pioneering Minds AI: Grayscale Hackathon 2026](https://luma.com/h6g357th) — **Attention Track**.
+
+## The Problem
+
+Social media apps weaponize dopamine through slot-machine mechanics — variable reward schedules, like counts, follower notifications, FOMO triggers, outrage bait — to create addiction loops. These manipulation techniques are invisible by design.
+
+## The Solution
+
+DopamineDetox makes the invisible visible:
+
+- **Feed Analyzer** — AI scans a social media feed and classifies every manipulation technique (FOMO, Social Proof, Outrage Bait, Vanity Metrics, Urgency, Emotional Manipulation, Engagement Bait, Fear Appeal)
+- **Split-Screen View** — Side-by-side comparison of your manipulated feed vs. a "detoxed" version stripped of psychological tricks
+- **Dopamine Hijack Score** — Each post gets a 0–100 score showing how aggressively it exploits your reward system
+- **Toxicity Dashboard** — Aggregate stats with technique breakdown bars showing manipulation patterns across your feed
+- **Paste Your Own** — Paste any real tweet, caption, or post for instant AI analysis
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS 4 + Framer Motion |
+| AI Engine | Google Gemini (via Vercel AI SDK) |
+| Icons | Lucide React |
+| Deployment | Vercel |
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 20+
+- A free Google AI API key from [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
+
+### Setup
+
+```bash
+git clone https://github.com/panforrest/DopamineDetox.git
+cd DopamineDetox
+npm install
+```
+
+Create a `.env` file:
+
+```
+GOOGLE_GENERATIVE_AI_API_KEY=your_api_key_here
+```
+
+Run the dev server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Route | Description |
+|-------|-------------|
+| `/` | Landing page — explains the concept with animated visuals |
+| `/analyze` | Feed Analyzer — split-screen demo with mock social media posts |
+| `/paste` | Paste Your Own — analyze any real social media content |
 
-## Learn More
+## How It Works
 
-To learn more about Next.js, take a look at the following resources:
+1. A simulated social media feed is displayed with realistic manipulative posts
+2. AI (Google Gemini) analyzes each post and identifies manipulation techniques
+3. Each technique gets a confidence score and specific explanation
+4. Posts are rewritten neutrally, stripped of all manipulation
+5. A side-by-side comparison reveals the difference
+6. Aggregate dashboard shows overall feed toxicity
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Hackathon Details
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Event**: Pioneering Minds AI: Grayscale Hackathon 2026
+- **Track**: Attention
+- **Date**: March 22, 2026
+- **Location**: Fordham Gabelli School of Business, NYC
 
-## Deploy on Vercel
+## Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Forrest Pan** — [@panforrest](https://github.com/panforrest)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [LinkedIn](https://www.linkedin.com/in/forrest-pan-153733232/)
+- [YouTube](https://www.youtube.com/@forrestpan1761)
