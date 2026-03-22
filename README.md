@@ -84,9 +84,12 @@ Open [http://localhost:3000](http://localhost:3000).
 - **Date**: March 22, 2026
 - **Location**: Fordham Gabelli School of Business, NYC
 
-## Author
+## Live Demo
 
-**Forrest Pan** — [@panforrest](https://github.com/panforrest)
+**[dopamine-detox-one.vercel.app](https://dopamine-detox-one.vercel.app)**
 
-- [LinkedIn](https://www.linkedin.com/in/forrest-pan-153733232/)
-- [YouTube](https://www.youtube.com/@forrestpan1761)
+## Team
+
+- **Forrest Pan** — [@panforrest](https://github.com/panforrest) | [LinkedIn](https://www.linkedin.com/in/forrest-pan-153733232/)
+- **Frank Yu**
+- **Jin Thakur**
